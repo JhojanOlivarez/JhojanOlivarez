@@ -1,13 +1,111 @@
-<h1 align="center">Hi 👋, I'm Jhojan Andres Olivarez Soto</h1>
-<h3 align="center">A passionate frontend developer from Colombia</h3>
+# Monorepo Supabase + Next.js
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/andres__olivare" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="andres__olivare" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/andres-olivarez-1aa158189?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/andres-olivarez-1aa158189?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" height="30" width="40" /></a>
-<a href="https://fb.com/andres olivarez" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="andres olivarez" height="30" width="40" /></a>
-<a href="https://instagram.com/andres__olivarez" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="andres__olivarez" height="30" width="40" /></a>
-</p>
+Este repositorio contiene un workspace gestionado con **Turborepo** y **PNPM** que incluye:
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com/amplify/" target="_blank" rel="noreferrer"> <img src="https://docs.amplify.aws/assets/logo-dark.svg" alt="amplify" width="40" height="40"/> </a> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://cassandra.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_cassandra/apache_cassandra-icon.svg" alt="cassandra" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+- `apps/web`: Aplicación Next.js con Tailwind CSS y modo oscuro/claro.
+- `apps/supabase`: Configuración de Supabase CLI con autenticación por correo/contraseña y políticas RLS.
+
+## Requisitos previos
+
+- [PNPM](https://pnpm.io/) 8+ (Corepack recomendado)
+- [Node.js](https://nodejs.org/) 18+
+- [Docker](https://www.docker.com/) y Docker Compose v2
+- [Supabase CLI](https://supabase.com/docs/guides/cli) (opcional si se usa el contenedor incluido)
+
+## Instalación
+
+```bash
+pnpm install
+```
+
+> Si la instalación falla por falta de acceso al registro privado, asegúrate de haber configurado las credenciales correctas en `~/.npmrc`.
+
+## Variables de entorno
+
+Copia los archivos `.env.example` al nivel correspondiente y actualiza los valores:
+
+```bash
+cp .env.example .env
+cp apps/web/.env.example apps/web/.env
+cp apps/supabase/supabase/.env.example apps/supabase/supabase/.env
+```
+
+Variables principales:
+
+- `NEXT_PUBLIC_SUPABASE_URL`: URL pública del proyecto Supabase.
+- `NEXT_PUBLIC_SUPABASE_ANON_KEY`: Clave anónima para el cliente web.
+- `SUPABASE_DB_PASSWORD`: Contraseña de la base de datos local.
+
+## Uso
+
+### Desarrollo local
+
+```bash
+pnpm dev
+```
+
+- `apps/web`: se sirve en `http://localhost:3000`.
+- `apps/supabase`: utiliza la configuración de `supabase/config.toml` y las migraciones de `supabase/migrations`.
+
+### Ejecutar Supabase localmente
+
+```bash
+pnpm --filter supabase start
+```
+
+> Requiere Docker. Los servicios se publican en los puertos `54321-54324` según el archivo `config.toml`.
+
+Para detener o reiniciar:
+
+```bash
+pnpm --filter supabase stop
+pnpm --filter supabase reset
+```
+
+### Test y lint
+
+```bash
+pnpm lint
+pnpm test
+```
+
+### Deploy
+
+El script `pnpm deploy` ejecuta el pipeline de Turborepo (`build` → `deploy`). Ajusta los comandos en cada proyecto según tu proveedor.
+
+## CI
+
+El flujo `ci.yml` ejecuta instalación, lint, test y verificación de build. Se puede extender con pasos de despliegue a gusto.
+
+## RLS y autenticación
+
+- La autenticación por correo/contraseña está habilitada en `supabase/config.toml`.
+- La migración `20240708120000_init.sql` crea la tabla `profiles` enlazada a `auth.users` y aplica políticas RLS para permitir que cada usuario gestione únicamente su perfil.
+- El trigger `handle_new_user` sincroniza automáticamente los registros entre `auth.users` y `public.profiles`.
+
+## Docker Compose
+
+Utiliza `docker-compose.yml` para ejecutar el frontend y la base de datos localmente con un solo comando:
+
+```bash
+docker compose up --build
+```
+
+## Estructura
+
+```
+.
+├── apps
+│   ├── supabase
+│   │   └── supabase
+│   │       ├── config.toml
+│   │       ├── migrations
+│   │       └── seed.sql
+│   └── web
+│       └── src
+│           └── app
+├── docker-compose.yml
+├── pnpm-workspace.yaml
+├── turbo.json
+└── .github/workflows/ci.yml
+```

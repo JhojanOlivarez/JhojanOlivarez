@@ -1,0 +1,26 @@
+# Node
+node_modules
+.pnpm-store
+
+# Output
+.next
+out
+build
+dist
+coverage
+
+# Env
+.env
+*.env.local
+apps/web/.env
+apps/supabase/supabase/.env
+
+# Supabase
+apps/supabase/supabase/.branches
+apps/supabase/supabase/.temp
+apps/supabase/supabase/.settings
+
+# Editor
+.vscode
+.idea
+.DS_Store

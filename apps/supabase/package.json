@@ -1,0 +1,14 @@
+{
+  "name": "supabase",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "supabase start",
+    "stop": "supabase stop",
+    "reset": "supabase db reset",
+    "types": "supabase gen types typescript --project-id ${SUPABASE_PROJECT_ID:-local} --schema public > supabase/types/database.types.ts"
+  },
+  "devDependencies": {
+    "@supabase/cli": "^1.178.8"
+  }
+}
